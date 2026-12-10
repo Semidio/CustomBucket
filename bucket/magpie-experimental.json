@@ -15,7 +15,8 @@
         ]
     ],
     "checkver": {
-        "github": "https://github.com/SAOG0721/Magpie",
+        "url": "https://api.github.com/repos/SAOG0721/Magpie/releases",
+        "jsonpath": "$[*].tag_name",
         "regex": "v([\\d.]+-experimental[\\w.-]*)"
     },
     "autoupdate": {
