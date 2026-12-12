@@ -1,12 +1,12 @@
 {
-    "version": "0.1.0",
+    "version": "0.2.0",
     "description": "A lightweight Calibre alternative",
     "homepage": "https://github.com/HustThulium/mihoyo_xuntu",
     "license": "GPL-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/HustThulium/mihoyo_xuntu/releases/download/v0.1.0/RouteOverlay-v0.1.0-windows-x64.zip",
-            "hash": "48e350fa0c83a993335ab702325ff3afcdf7725b84306d7273de9ef5515ac17c"
+            "url": "https://github.com/HustThulium/mihoyo_xuntu/releases/download/v0.2.0/RouteOverlay-v0.2.0-windows-x64.zip",
+            "hash": "e3361bb80ea94ef714a23522ca19c96930e402d0d2a35c2f8b3727ca741035a7"
         }
     },
     "extract_dir": "RouteOverlay",
