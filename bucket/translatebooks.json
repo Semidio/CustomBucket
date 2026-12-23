@@ -1,12 +1,12 @@
 {
-    "version": "1.8.5",
+    "version": "1.8.6",
     "description": "Translate full-length books and documents with AI (Ollama, OpenAI, Gemini, etc). Preserves formatting. Resumes where you left off. No file size limits.",
     "homepage": "https://github.com/hydropix/TranslateBooksWithLLMs",
     "license": "AGPL-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/hydropix/TranslateBooksWithLLMs/releases/download/v1.8.5/TranslateBook-Windows.zip",
-            "hash": "9aa00d9488850f2880d1e4ae34ea504ce3890ac8335212ff05b54acc0dd4f15c"
+            "url": "https://github.com/hydropix/TranslateBooksWithLLMs/releases/download/v1.8.6/TranslateBook-Windows.zip",
+            "hash": "f2003f89bb2db7d4051cbfb7bce046edd1779458a5b5d5b552707f6485c5e54f"
         }
     },
     "bin": "TranslateBook.exe",
