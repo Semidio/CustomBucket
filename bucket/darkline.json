@@ -1,0 +1,42 @@
+{
+    "version": "1.7.11",
+    "description": "Darkline: a free, native PDF reader and editor",
+    "homepage": "https://anoma.ly/darkline",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/anomalyco/darkline/releases/download/v1.7.11/darkline-1.7.11-windows-x64-portable.exe#/darkline.exe",
+            "hash": "66947a7fceb2e6f235567420280969558880c88b2efc6e5750bfce4cd9d29dba"
+        },
+        "arm64": {
+            "url": "https://github.com/anomalyco/darkline/releases/download/v1.7.11/darkline-1.7.11-windows-arm64-portable.exe#/darkline.exe",
+            "hash": "ad35ad1d4e3d1b5815e573e45b29b4952854e87ac98231659ca3d714703a6c1e"
+        }
+    },
+    "bin": "darkline.exe",
+    "shortcuts": [
+        [
+            "darkline.exe",
+            "Darkline"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/anomalyco/darkline"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/anomalyco/darkline/releases/download/v$version/darkline-$version-windows-x64-portable.exe#/darkline.exe",
+                "hash": {
+                    "mode": "github"
+                }
+            },
+            "arm64": {
+                "url": "https://github.com/anomalyco/darkline/releases/download/v$version/darkline-$version-windows-arm64-portable.exe#/darkline.exe",
+                "hash": {
+                    "mode": "github"
+                }
+            }
+        }
+    }
+}
