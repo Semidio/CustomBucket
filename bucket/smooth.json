@@ -1,16 +1,16 @@
 {
-    "version": "0.7.0",
+    "version": "0.7.1",
     "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
     "homepage": "https://github.com/fursonek/smooth",
     "license": "GPL-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/fursonek/smooth/releases/download/v0.7.0/smooth.exe",
-            "hash": "dcbb0c4dc8d864153b49f0e3a85cb63f473572319c9c99ae9291115caeb0af07"
+            "url": "https://github.com/fursonek/smooth/releases/download/v0.7.1/smooth.exe",
+            "hash": "6dffd3ca52b0dbb9ea70efc86d2f6f89399670c76a97ab0f85f299c4136424d0"
         },
         "arm64": {
-            "url": "https://github.com/fursonek/smooth/releases/download/v0.7.0/smooth-arm64.exe#/smooth.exe",
-            "hash": "3802cfe77042d6cc1b85b20fec5191f6af74de4e9a1224c5adf42b36cdce30d8"
+            "url": "https://github.com/fursonek/smooth/releases/download/v0.7.1/smooth-arm64.exe#/smooth.exe",
+            "hash": "fc9eb96f8df5fd26de44c559efa66b889602f4a3f59085d815d1c97b25693456"
         }
     },
     "bin": "smooth.exe",
